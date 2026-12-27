@@ -2,33 +2,36 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
+subtitle: Ph.D. Candidate, <a href="https://en.snu.ac.kr">Seoul National University</a> · Cellular Networks and Networked Systems
 
 profile:
   align: right
   image: prof_pic.jpg
-  image_circular: false # crops the image to make it circular
+  image_circular: false
   more_info: >
-    <p>555 your office number</p>
-    <p>123 your address street</p>
-    <p>Your City, State 12345</p>
+    <p><a href="https://nxc.snu.ac.kr/home">Networked Computing Lab (NxC)</a></p>
+    <p>Electrical and Computer Engineering</p>
+    <p>Seoul National University</p>
+    <p>Seoul, Korea</p>
 
-selected_papers: true # includes a list of papers marked as "selected={true}"
-social: true # includes social icons at the bottom of the page
+selected_papers: true
+social: true
 
 announcements:
-  enabled: true # includes a list of news items
-  scrollable: true # adds a vertical scroll bar if there are more than 3 news items
-  limit: 5 # leave blank to include all the news in the `_news` folder
+  enabled: false
 
 latest_posts:
-  enabled: true
-  scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
-  limit: 3 # leave blank to include all the blog posts
+  enabled: false
 ---
 
-Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](https://www.reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
+I am **Serae Kim** (김세래), a Ph.D. candidate in Electrical and Computer Engineering at Seoul National University, advised by Prof. Kyunghan Lee in the [Networked Computing Lab (NxC)](https://nxc.snu.ac.kr/home).
 
-Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
+I build cellular systems in which applications, the radio access network (RAN), and compute work together end to end. Removing one bottleneck often just moves the problem elsewhere: a network can have spare capacity while an application still misses its deadline, or have GPUs installed that are too costly to provision well. I design the interfaces that let each part keep control of its own resources while improving the outcome for the whole system.
 
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them.
+My thesis, *Cellular RANs as Coordination Substrates*, develops this idea along three lines:
+
+- **Application-aware scheduling.** Using what applications actually need, such as the delivery deadline of a complete data unit, to drive radio scheduling.
+- **Compute-first radio.** Planning and controlling the compute that virtualized RANs run on, together with the radio itself.
+- **AI-RAN resource sharing and fair access.** Sharing infrastructure between AI and RAN workloads while protecting connectivity for everyone.
+
+I am always glad to talk about these topics. The best way to reach me is [email](mailto:seraekim@snu.ac.kr).

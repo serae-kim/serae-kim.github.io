@@ -1,7 +1,6 @@
 ---
 permalink: /robots.txt
 ---
+# Temporary: blocks search engines. To go public, delete the "/" after Disallow:
 User-agent: *
-Disallow:
-
-Sitemap: {{ site.baseurl | prepend: site.url }}/sitemap.xml
+Disallow: /

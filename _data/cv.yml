@@ -1,189 +1,98 @@
 cv:
-  name: Albert Einstein
-  label: Scientist
-  email: einstein@example.com
-  location: Princeton, NJ
-  image: ""
-  summary: A German-born theoretical physicist, widely ranked among the greatest and most influential scientists of all time
-
-  social_networks:
-    - network: X
-      username: AlbertEinstein
-    - network: GitHub
-      username: example
-    - network: LinkedIn
-      username: example
-
-  address:
-    street: 2712 Broadway St
-    city: San Francisco
-    region: California
-    postalCode: CA 94115
-    countryCode: US
+  name: Serae Kim
+  label: Ph.D. Candidate, Seoul National University
+  email: seraekim@snu.ac.kr
+  location: Seoul, Korea
+  summary: Ph.D. candidate working on cellular RAN systems that coordinate applications, radio, and compute end to end.
 
   sections:
     Education:
-      - institution: University of Zurich
-        location: Zurich, Switzerland
-        url: https://www.uzh.ch/
-        area: Physics
-        studyType: PhD
-        start_date: 1900
-        end_date: 1905
-        score: ""
-        courses: "Theory of Relativity"
+      - institution: Seoul National University
+        location: Seoul, Korea
+        area: Electrical and Computer Engineering
+        studyType: Combined M.S./Ph.D. program
+        start_date: 2022-03
         highlights:
-          - Description 1.
-          - Description 2.
+          - "Advisor: Prof. Kyunghan Lee, Networked Computing Lab (NxC)"
+          - "Thesis: Cellular RANs as Coordination Substrates: Application Semantics, Shared Compute, and Public Guarantees"
 
-      - institution: Eidgenössische Technische Hochschule
-        location: Zurich, Switzerland
-        area: Physics
-        studyType: Federal teaching diploma
-        start_date: 1896
-        end_date: 1900
+      - institution: Ewha Womans University
+        location: Seoul, Korea
+        area: Electronics and Electrical Engineering
+        studyType: B.S.
+        start_date: 2017-03
+        end_date: 2022-02
         highlights:
-          - Description 1.
-          - Description 2.
-
-    Experience:
-      - company: Institute for Advanced Study, Princeton University
-        position: Professor of Theoretical Physics
-        location: Princeton University, NJ
-        start_date: 1933
-        end_date: 1955
-        summary: Teaching at Palmer Physical Laboratory (now 302 Frist Campus Center). While not a professor at Princeton, I associated with the physics professors and continued to give lectures on campus.
-        highlights:
-          - Relativity
-          - Description 2.
-
-      - company: California Institute of Technology
-        position: Visiting Professor
-        location: Pasadena, California, US
-        start_date: 1933
-        end_date: 1933
-        highlights:
-          - Description 1.
-          - Description 2.
-
-      - company: Kaiser Wilhelm Institute for Physics
-        position: Director
-        location: Berlin, Germany
-        start_date: 1917
-        end_date: 1933
-
-      - company: Karl-Ferdinand University
-        position: Professor of Theoretical Physics
-        location: Prague, Czechoslovakia
-        start_date: 1911
-        end_date: 1917
-
-      - company: University of Zurich
-        position: Associate Professor of Theoretical Physics
-        location: Zurich, Switzerland
-        start_date: 1909
-        end_date: 1911
-
-    Volunteer:
-      - company: People's Climate March
-        position: Lead Organizer
-        location: Zurich, Switzerland
-        start_date: 2014-04-01
-        end_date: 2015-07-01
-        summary: Lead organizer for the New York City branch of the People's Climate March, the largest climate march in history.
-        highlights:
-          - "Awarded 'Climate Hero' award by Greenpeace for my efforts organizing the march."
-          - "Men of the year 2014 by Time magazine"
-
-    Awards:
-      - title: Nobel Prize in Physics
-        authors:
-          - "Royal Swedish Academy of Sciences"
-        date: 1921-11-01
-        awarder: Royal Swedish Academy of Sciences
-        url: https://www.nobelprize.org/prizes/physics/1921/einstein/biographical/
-        summary: The Nobel Prizes are five separate prizes that, according to Alfred Nobel's will of 1895, are awarded to 'those who, during the preceding year, have conferred the greatest benefit to humankind.'
-
-      - title: Max Planck Medal
-        authors:
-          - "German Physical Society"
-        date: 2029
-        awarder: German Physical Society
-        summary: Awarded for outstanding scientific achievement
+          - "Undergraduate research intern, MCNL (V2X), advised by Prof. Hyunggon Park"
 
     Publications:
-      - title: Zur Elektrodynamik bewegter Körper
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1905-06-30
-        url: https://en.wikisource.org/wiki/Translation:On_the_Electrodynamics_of_Moving_Bodies
-        summary: It concerned an interpretation of the Michelson–Morley experiment and the properties of light and time. Special relativity incorporates the principle that the speed of light is the same for all inertial observers regardless of the state of motion of the source.
+      - title: "AppRAN: Lookahead Scheduling for Timely Delivery of Application Data Units in O-RAN"
+        publisher: IEEE INFOCOM (to appear)
+        releaseDate: "2027"
+        summary: "**S. Kim**, S. Jin, C. Joe-Wong, K. Lee"
+      - title: End-to-End Coordination of RAN and Edge Server for Latency-Critical Inference Serving over Cellular Networks
+        publisher: ACM CoNEXT (Proceedings of the ACM on Networking)
+        releaseDate: 2025-11
+        url: https://doi.org/10.1145/3768987
+        summary: "S. Jin, **S. Kim**, S. Ha, K. Lee"
+      - title: Co-scheduling of Radio and Computing Resource for Resource-Efficient Latency Guarantee in 6G
+        publisher: CloudNet Workshop
+        releaseDate: "2023"
+        summary: "S. Jin, **S. Kim**, K. Lee"
+      - title: Towards Enabling Performance-Guaranteed Slice Management and Orchestration in 6G
+        publisher: EuCNC & 6G Summit, pp. 729-734
+        releaseDate: "2023"
+        summary: "**S. Kim**, S. Jin, J. Kim, K. Lee"
+      - title: Channel-Adaptive Resource Allocation Architecture for Resource-Efficient RAN Slicing
+        publisher: ICTC, pp. 1523-1525
+        releaseDate: "2022"
+        summary: "**S. Kim**, S. Jin, J. Kim, K. Lee"
 
-      - title: Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1905-03-18
-        url: https://de.wikisource.org/wiki/Über_einen_die_Erzeugung_und_Verwandlung_des_Lichtes_betreffenden_heuristischen_Gesichtspunkt
-        summary: In the second paper, he applied the quantum theory to light to explain the photoelectric effect. In particular, he used the idea of light quanta (photons) to explain experimental results, but stressed the importance of the experimental results. The importance of his work on the photoelectric effect earned him the Nobel Prize in Physics in 1921.
+    Domestic Conference Papers (in Korean):
+      - bullet: "**S. Kim**, S. Jin, T. Kim, K. Lee. *A Customized Radio Resource Scheduling Framework for Stable Application-Level Delay Guarantees under Wireless Channel Variation.* KICS, 2025."
+      - bullet: "S. Jin, **S. Kim**, K. Lee. *Resource-Efficient Radio Resource Allocation for Application Performance Guarantees.* KICS, 2023."
+      - bullet: "**S. Kim**, S. Jin, K. Lee. *Radio Resource Allocation for Application Performance Guarantees Using Application-Level Information.* JCCI, 2023."
 
-      - title: Die Grundlage der allgemeinen Relativitätstheorie
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1916-03-20
-        url: https://de.wikisource.org/wiki/Die_Grundlage_der_allgemeinen_Relativitätstheorie
-        summary: The publication of the theory of general relativity made him internationally famous. He was professor of physics at the universities of Zurich (1909–1911) and Prague (1911–1912), before he returned to ETH Zurich (1912–1914).
+    Honors and Awards:
+      - title: Gold Prize, Samsung HumanTech Paper Award
+        date: "2023"
+        awarder: Samsung
+        summary: With Sunghyun Jin
+      - title: Encouragement Award, KICS Fall Undergraduate Paper Competition
+        date: "2019"
+        awarder: Korean Institute of Communications and Information Sciences (KICS)
 
-    Skills:
-      - name: Physics
-        level: Master
-        icon: fa-solid fa-hashtag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
-
-    Languages:
-      - name: German
-        summary: "Native speaker"
-
-      - name: English
-        summary: "Fluent"
-
-    Interests:
-      - name: Physics
-        icon: fa-solid fa-tag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
-
-    Certificates:
-      - name: Machine Learning
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-location-dot
-
-      - name: Quantum Computing
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-tag
-
-      - name: Quantum Information
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-envelope
-
-    Projects:
-      - name: Quantum Computing
-        summary: Quantum computing is the use of quantum-mechanical phenomena such as superposition and entanglement to perform computation. Computers that perform quantum computations are known as quantum computers.
+    Experience:
+      - company: 3GPP
+        position: "Contributor, SA2 #176"
+        location: Prague, Czechia
+        date: 2026-08
         highlights:
-          - Quantum Teleportation
-          - Quantum Cryptography
-        start_date: 2018-01-01
-        end_date: 2018-01-01
+          - "Seoul National University contribution to the 6G architecture study, Key Issue #19 (6G Network for AI): *Clarification on monitored status for AI inference service execution* (S2-2607949)"
+      - company: 3GPP
+        position: "Participant, SA2 #175 (in person)"
+        location: Dalian, China
+        date: 2026-05
+      - company: Seoul National University
+        position: Teaching Assistant, Design of Network Protocols with Experiments
+        date: 2023-09
+      - company: Seoul National University
+        position: Teaching Assistant, Data Structure
+        date: 2022-09
 
-    References:
-      - name: Professor John Doe
-        icon: fa-solid fa-laptop
-        reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
+    Systems and Demonstrations:
+      - bullet: "**End-to-end NVIDIA Aerial testbed.** Coordinated multiple vendors to bring up the lab's end-to-end testbed, and demonstrated it live at 6G Vision Festa."
 
-      - name: Professor Jane Smith
-        icon: fa-solid fa-thumbtack
-        reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
+    Invited Talks:
+      - bullet: "Fibrolan Annual Sales Meeting, Israel (online), January 2027."
+
+    Media:
+      - bullet: "Television appearance, YTN (in Korean). [Video](https://youtu.be/aS2BxmvkFlc)"
+
+    Patent Applications (Korea):
+      - bullet: "Shared Memory Space for Meeting Application Latency through Joint Control of Edge Servers and O-RAN. 10-2024-0167121, 2024."
+      - bullet: "Mobile Network Architecture for Combining Distributed O-RAN Functions with Cloud-Based Applications. 10-2024-0167137, 2024."
+      - bullet: "Method and Apparatus for Slice Resource Scheduling in Radio Access Networks. 10-2023-0183230, 2023."
+      - bullet: "Method and Apparatus for Per-Slice Radio Resource Allocation. 10-2023-0172222, 2023."
+      - bullet: "Cooperative Scheduling of Radio and Computing Resources for Application-Level Performance Guarantees. 10-2023-0163850, 2023."
+      - bullet: "Radio Resource Allocation for Guaranteeing Application Service Performance. 10-2023-0160582, 2023."
