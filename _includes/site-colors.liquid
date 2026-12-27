@@ -1,6 +1,9 @@
 <style>
-  /* Site colors. Change them here and every page follows. */
-  :root { --global-theme-color: #12357c; --global-hover-color: #12357c; --global-code-bg-color: rgba(18, 53, 124, 0.05); }
-  .publications ol.bibliography li .abbr abbr.badge { background-color: #cc7000 !important; color: #fff !important; font-size: 0.8rem; }
+  /* Site color: tab:blue (#1f77b4). Change it here and every page follows. */
+  :root { --global-theme-color: #1f77b4; --global-hover-color: #1f77b4; --global-code-bg-color: rgba(31, 119, 180, 0.05); }
+  html[data-theme="dark"] { --global-theme-color: #5fa8dc; --global-hover-color: #5fa8dc; --global-card-bg-color: #212529; }
+  .publications ol.bibliography li .abbr abbr.badge { background-color: var(--global-theme-color) !important; color: var(--global-card-bg-color) !important; font-size: 0.8rem; }
+  .publications .bibtex pre, .publications .bibtex pre span { color: var(--global-text-color) !important; }
+  .publications .bibtex pre .nc { color: var(--global-theme-color) !important; }
   .navbar-brand.title { font-weight: 700 !important; }
 </style>

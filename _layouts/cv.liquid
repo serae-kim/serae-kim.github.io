@@ -17,6 +17,10 @@ layout: default
   .cv .row h6.title { margin-top: 0; }
   .cv ul.list-group > li.list-group-item { padding-top: 0.6rem !important; padding-bottom: 0.6rem !important; }
   .cv ul.items { margin-bottom: 0; }
+  /* PDF download button next to the page title */
+  .post-title a[href$=".pdf"] { display: inline-flex; align-items: center; gap: 0.45rem; margin-top: 0.6rem; padding: 0.45rem 0.9rem; border-radius: 0.3rem; background-color: var(--global-theme-color); color: var(--global-card-bg-color) !important; font-size: 0.95rem; font-weight: 500; line-height: 1; text-decoration: none; }
+  .post-title a[href$=".pdf"]::after { content: "Download PDF"; }
+  .post-title a[href$=".pdf"]:hover { opacity: 0.85; text-decoration: none; }
 </style>
 
 {% assign cv_feature_enabled = site.al_folio.features.cv.enabled | default: true %}
