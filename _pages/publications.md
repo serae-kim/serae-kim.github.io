@@ -9,8 +9,6 @@ nav_order: 2
 
 <!-- _pages/publications.md -->
 
-{% include site-colors.liquid %}
-
 <!-- Bibsearch Feature -->
 
 {% include bib_search.liquid %}

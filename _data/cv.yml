@@ -3,6 +3,7 @@ cv:
   label: Ph.D. Candidate, Seoul National University
   email: seraekim@snu.ac.kr
   location: Seoul, Korea
+  summary: Ph.D. candidate working on cellular RAN systems that coordinate applications, radio, and compute end to end.
 
   sections:
     Education:
@@ -12,7 +13,8 @@ cv:
         studyType: Combined M.S./Ph.D. program
         start_date: 2022-03
         highlights:
-          - "Advisor: Prof. Kyunghan Lee, Networked Computing Lab (NXC)"
+          - "Advisor: Prof. Kyunghan Lee, Networked Computing Lab (NxC)"
+          - "Thesis: Cellular RANs as Coordination Substrates: Application Semantics, Shared Compute, and Public Guarantees"
 
       - institution: Ewha Womans University
         location: Seoul, Korea
@@ -20,51 +22,47 @@ cv:
         studyType: B.S.
         start_date: 2017-03
         end_date: 2022-02
+        highlights:
+          - "Undergraduate research intern, MCNL (V2X), advised by Prof. Hyunggon Park"
 
     Publications:
       - title: "AppRAN: Lookahead Scheduling for Timely Delivery of Application Data Units in O-RAN"
         publisher: IEEE INFOCOM (to appear)
         releaseDate: "2027"
-        summary: "**Serae Kim**, Sunghyun Jin, Carlee Joe-Wong, Kyunghan Lee"
+        summary: "**S. Kim**, S. Jin, C. Joe-Wong, K. Lee"
       - title: End-to-End Coordination of RAN and Edge Server for Latency-Critical Inference Serving over Cellular Networks
         publisher: ACM CoNEXT (Proceedings of the ACM on Networking)
         releaseDate: 2025-11
-        summary: "Sunghyun Jin, **Serae Kim**, Sangtae Ha, Kyunghan Lee"
-      - title: Co-Scheduling of Radio and Computing Resources for Resource-Efficient Latency Guarantee in 6G
-        publisher: IEEE CloudNet Workshop, pp. 472-476
+        url: https://doi.org/10.1145/3768987
+        summary: "S. Jin, **S. Kim**, S. Ha, K. Lee"
+      - title: Co-scheduling of Radio and Computing Resource for Resource-Efficient Latency Guarantee in 6G
+        publisher: CloudNet Workshop
         releaseDate: "2023"
-        summary: "Sunghyun Jin, **Serae Kim**, Kyunghan Lee"
+        summary: "S. Jin, **S. Kim**, K. Lee"
       - title: Towards Enabling Performance-Guaranteed Slice Management and Orchestration in 6G
         publisher: EuCNC & 6G Summit, pp. 729-734
         releaseDate: "2023"
-        summary: "**Serae Kim**, Sunghyun Jin, Junseon Kim, Kyunghan Lee"
+        summary: "**S. Kim**, S. Jin, J. Kim, K. Lee"
       - title: Channel-Adaptive Resource Allocation Architecture for Resource-Efficient RAN Slicing
         publisher: ICTC, pp. 1523-1525
         releaseDate: "2022"
-        summary: "**Serae Kim**, Sunghyun Jin, Junseon Kim, Kyunghan Lee"
+        summary: "**S. Kim**, S. Jin, J. Kim, K. Lee"
 
     Domestic Conference Papers (in Korean):
-      - bullet: "**Serae Kim**, Sunghyun Jin, Taehun Kim, Kyunghan Lee. *A Customized Radio Resource Scheduling Framework for Stable Application-Level Delay Guarantees under Wireless Channel Variation.* KICS, 2025."
-      - bullet: "Sunghyun Jin, **Serae Kim**, Kyunghan Lee. *Resource-Efficient Radio Resource Allocation for Application Performance Guarantees.* KICS, 2023."
-      - bullet: "**Serae Kim**, Sunghyun Jin, Kyunghan Lee. *Radio Resource Allocation for Application Performance Guarantees Using Application-Level Information.* JCCI, 2023."
+      - bullet: "**S. Kim**, S. Jin, T. Kim, K. Lee. *A Customized Radio Resource Scheduling Framework for Stable Application-Level Delay Guarantees under Wireless Channel Variation.* KICS, 2025."
+      - bullet: "S. Jin, **S. Kim**, K. Lee. *Resource-Efficient Radio Resource Allocation for Application Performance Guarantees.* KICS, 2023."
+      - bullet: "**S. Kim**, S. Jin, K. Lee. *Radio Resource Allocation for Application Performance Guarantees Using Application-Level Information.* JCCI, 2023."
 
     Honors and Awards:
+      - title: Gold Prize, Samsung HumanTech Paper Award
+        date: "2023"
+        awarder: Samsung
+        summary: With Sunghyun Jin
       - title: Encouragement Award, KICS Fall Undergraduate Paper Competition
         date: "2019"
         awarder: Korean Institute of Communications and Information Sciences (KICS)
 
     Experience:
-      - company: 6G Vision Fest 2026
-        position: "Live Demonstration: 6G AI API on an End-to-End NVIDIA Aerial Testbed"
-        location: Incheon, Korea
-        date: 2026-12
-        highlights:
-          - "Demonstrated a 6G AI API live on site, over the air (5G NR band n79)"
-          - "Coordinated multiple vendors to bring up the lab's end-to-end testbed"
-      - company: AI-RAN Alliance
-        position: "Participant, All-Member Meeting (in person)"
-        location: Seoul, Korea
-        date: 2026-11
       - company: 3GPP
         position: "Contributor, SA2 #176"
         location: Prague, Czechia
@@ -75,45 +73,26 @@ cv:
         position: "Participant, SA2 #175 (in person)"
         location: Dalian, China
         date: 2026-05
-      - company: AI-RAN Alliance
-        position: "Participant, Member Meeting (in person)"
-        location: Boston, MA, USA
-        date: 2025-11
-      - company: MCNL, Ewha Womans University
-        position: Undergraduate Research Intern (V2X)
-        location: Seoul, Korea
-        highlights:
-          - "Advisor: Prof. Hyunggon Park"
+      - company: Seoul National University
+        position: Teaching Assistant, Design of Network Protocols with Experiments
+        date: 2023-09
+      - company: Seoul National University
+        position: Teaching Assistant, Data Structure
+        date: 2022-09
 
-    Teaching:
-      - bullet: "Teaching Assistant, Design of Network Protocols with Experiments, Seoul National University, Fall 2023"
-      - bullet: "Teaching Assistant, Data Structure, Seoul National University, Fall 2022"
+    Systems and Demonstrations:
+      - bullet: "**End-to-end NVIDIA Aerial testbed.** Coordinated multiple vendors to bring up the lab's end-to-end testbed, and demonstrated it live at 6G Vision Festa."
 
-    Talks:
-      - bullet: "Invited talk, Fibrolan Annual Sales Meeting, Israel (online), January 2027."
-      - bullet: "NXC Lab featured on *Golden Compass* (황금나침반), YTN, Korea, November 2026. [Video](https://youtu.be/aS2BxmvkFlc)"
-      - bullet: "Talk, A3 Foresight Program, Beijing, China, 2024."
+    Invited Talks:
+      - bullet: "Fibrolan Annual Sales Meeting, Israel (online), January 2027."
 
-    Granted and Allowed Patents (Korea):
-      - bullet: "Kyunghan Lee, Sunghyun Jin, **Serae Kim**. *Shared Memory Space for Meeting Application Latency through Joint Control of Edge Servers and O-RAN.* 10-2024-0167121, filed 2024 (allowed; registration pending)."
-      - bullet: "Kyunghan Lee, Sunghyun Jin, **Serae Kim**. *Mobile Network Architecture for Combining Distributed O-RAN Functions with Cloud-Based Applications.* 10-2024-0167137, filed 2024 (allowed; registration pending)."
-
-    Patent Applications (International, PCT):
-      - bullet: "Kyunghan Lee, Sunghyun Jin, **Serae Kim**. *Method and Apparatus for Energy-Efficient Radio and Computing Resource Allocation for AI Services in RAN.* PCT/KR2026/015083, filed 2026."
+    Media:
+      - bullet: "Television appearance, YTN (in Korean). [Video](https://youtu.be/aS2BxmvkFlc)"
 
     Patent Applications (Korea):
-      - bullet: "Kyunghan Lee, **Serae Kim**, Sunghyun Jin. *RAN Compute Timing and Workload Control on Shared Computing Infrastructure.* 10-2026-0250914, filed 2026."
-      - bullet: "Kyunghan Lee, Sunghyun Jin, **Serae Kim**. *Energy-Efficient Radio and Computing Resource Allocation for AI Services in RAN.* 10-2025-0143071, filed 2025."
-      - bullet: "Kyunghan Lee, Sunghyun Jin, **Serae Kim**, Changmin Lee. *Method and Electronic Device for MAC Scheduling in Wireless Communication.* 10-2025-0119318, filed 2025."
-      - bullet: "Kyunghan Lee, Sunghyun Jin, **Serae Kim**, Changmin Lee. *Method and Electronic Device for MAC Scheduling in Wireless Communication.* 10-2025-0101399, filed 2025."
-      - bullet: "Kyunghan Lee, **Serae Kim**. *Method and Apparatus for Slice Resource Scheduling in Radio Access Networks.* 10-2023-0183230, filed 2023 (PCT application also filed)."
-      - bullet: "Kyunghan Lee, **Serae Kim**. *Method and Apparatus for Per-Slice Radio Resource Allocation.* 10-2023-0172222, filed 2023 (PCT application also filed)."
-      - bullet: "Kyunghan Lee, Sunghyun Jin, **Serae Kim**. *Cooperative Scheduling of Radio and Computing Resources for Application-Level Performance Guarantees.* 10-2023-0163850, filed 2023."
-      - bullet: "Kyunghan Lee, **Serae Kim**, Sunghyun Jin. *Radio Resource Allocation for Guaranteeing Application Service Performance.* 10-2023-0160582, filed 2023."
-
-    Software Copyright Registrations (Korea):
-      - bullet: "Kyunghan Lee, **Serae Kim**, Sunghyun Jin, Chanjeong Park, DongGyu Yang. *Application-Network Programmable Interface for Determining Network Priority and Recomputation Level from High-Level Application Requests.* 2026."
-      - bullet: "Sunghyun Jin, **Serae Kim**. *gNB-Side DNN Inference Dispatch Controller for Cooperative Operation of RAN and MEC.* 2026."
-      - bullet: "Kyunghan Lee, **Serae Kim**, Sunghyun Jin. *OAI-Based RRM Software for Resource-Efficiently Meeting Network Transfer-Time Requirements.* 2024."
-      - bullet: "Kyunghan Lee, **Serae Kim**. *Simulator for Channel-Adaptive Resource Allocation in Radio Access Networks.* 2022."
-      - bullet: "Jungmin Kwon, Misun Yu, Minkyung Kim, **Serae Kim**, Hyunggon Park. *Simulator for Measuring the Distribution of Mobile Nodes Capable of Data Delivery by Transmit Power.* C-2019-035663, 2019."
+      - bullet: "Shared Memory Space for Meeting Application Latency through Joint Control of Edge Servers and O-RAN. 10-2024-0167121, 2024."
+      - bullet: "Mobile Network Architecture for Combining Distributed O-RAN Functions with Cloud-Based Applications. 10-2024-0167137, 2024."
+      - bullet: "Method and Apparatus for Slice Resource Scheduling in Radio Access Networks. 10-2023-0183230, 2023."
+      - bullet: "Method and Apparatus for Per-Slice Radio Resource Allocation. 10-2023-0172222, 2023."
+      - bullet: "Cooperative Scheduling of Radio and Computing Resources for Application-Level Performance Guarantees. 10-2023-0163850, 2023."
+      - bullet: "Radio Resource Allocation for Guaranteeing Application Service Performance. 10-2023-0160582, 2023."
