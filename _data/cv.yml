@@ -25,28 +25,28 @@ cv:
       - title: "AppRAN: Lookahead Scheduling for Timely Delivery of Application Data Units in O-RAN"
         publisher: IEEE INFOCOM (to appear)
         releaseDate: "2027"
-        summary: "**Serae Kim**, Sunghyun Jin, Carlee Joe-Wong, Kyunghan Lee"
+        summary: "**Serae Kim**, Sunghyun Jin, Carlee Joe-Wong\\*, Kyunghan Lee\\*"
       - title: End-to-End Coordination of RAN and Edge Server for Latency-Critical Inference Serving over Cellular Networks
         publisher: ACM CoNEXT (Proceedings of the ACM on Networking)
         releaseDate: 2025-11
-        summary: "Sunghyun Jin, **Serae Kim**, Sangtae Ha, Kyunghan Lee"
+        summary: "Sunghyun Jin, **Serae Kim**, Sangtae Ha\\*, Kyunghan Lee\\*"
       - title: Co-Scheduling of Radio and Computing Resources for Resource-Efficient Latency Guarantee in 6G
         publisher: IEEE CloudNet Workshop, pp. 472-476
         releaseDate: "2023"
-        summary: "Sunghyun Jin, **Serae Kim**, Kyunghan Lee"
+        summary: "Sunghyun Jin, **Serae Kim**, Kyunghan Lee\\*"
       - title: Towards Enabling Performance-Guaranteed Slice Management and Orchestration in 6G
         publisher: EuCNC & 6G Summit, pp. 729-734
         releaseDate: "2023"
-        summary: "**Serae Kim**, Sunghyun Jin, Junseon Kim, Kyunghan Lee"
+        summary: "**Serae Kim**, Sunghyun Jin, Junseon Kim, Kyunghan Lee\\*"
       - title: Channel-Adaptive Resource Allocation Architecture for Resource-Efficient RAN Slicing
         publisher: ICTC, pp. 1523-1525
         releaseDate: "2022"
-        summary: "**Serae Kim**, Sunghyun Jin, Junseon Kim, Kyunghan Lee"
+        summary: "**Serae Kim**, Sunghyun Jin, Junseon Kim, Kyunghan Lee\\*"
 
     Domestic Conference Papers (in Korean):
-      - bullet: "**Serae Kim**, Sunghyun Jin, Taehun Kim, Kyunghan Lee. *A Customized Radio Resource Scheduling Framework for Stable Application-Level Delay Guarantees under Wireless Channel Variation.* KICS, 2025."
-      - bullet: "Sunghyun Jin, **Serae Kim**, Kyunghan Lee. *Resource-Efficient Radio Resource Allocation for Application Performance Guarantees.* KICS, 2023."
-      - bullet: "**Serae Kim**, Sunghyun Jin, Kyunghan Lee. *Radio Resource Allocation for Application Performance Guarantees Using Application-Level Information.* JCCI, 2023."
+      - bullet: "**Serae Kim**, Sunghyun Jin, Taehun Kim, Kyunghan Lee\\*. *A Customized Radio Resource Scheduling Framework for Stable Application-Level Delay Guarantees under Wireless Channel Variation.* KICS, 2025."
+      - bullet: "Sunghyun Jin, **Serae Kim**, Kyunghan Lee\\*. *Resource-Efficient Radio Resource Allocation for Application Performance Guarantees.* KICS, 2023."
+      - bullet: "**Serae Kim**, Sunghyun Jin, Kyunghan Lee\\*. *Radio Resource Allocation for Application Performance Guarantees Using Application-Level Information.* JCCI, 2023."
 
     Skills:
       - name: RAN software
