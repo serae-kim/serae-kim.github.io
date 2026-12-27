@@ -9,6 +9,10 @@ nav_order: 2
 
 <!-- _pages/publications.md -->
 
+<style>
+  .publications ol.bibliography li .abbr abbr.badge { background-color: #f09e39 !important; color: #222 !important; }
+</style>
+
 <!-- Bibsearch Feature -->
 
 {% include bib_search.liquid %}

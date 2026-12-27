@@ -27,6 +27,7 @@ latest_posts:
   .name-icons { display: inline-flex; gap: 0.7rem; font-size: 1.4rem; line-height: 1; }
   .name-icons a, .name-icons a:hover { text-decoration: none; }
   .name-sub { flex-basis: 100%; margin: 0.4rem 0 1rem; }
+  .publications ol.bibliography li .abbr abbr.badge { background-color: #f09e39 !important; color: #222 !important; }
 </style>
 
 Hello! I'm a Ph.D. candidate in Electrical and Computer Engineering at Seoul National University, advised by Prof. Kyunghan Lee in the [Networked Computing Lab (NxC)](https://nxc.snu.ac.kr/home).
