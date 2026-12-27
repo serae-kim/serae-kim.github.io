@@ -62,6 +62,10 @@ cv:
         highlights:
           - "Demonstrated a 6G AI API live on the lab's end-to-end NVIDIA Aerial testbed"
           - "Coordinated multiple vendors to bring up the testbed"
+      - company: AI-RAN Alliance
+        position: "Participant, All-Member Meeting (in person)"
+        location: Seoul, Korea
+        date: 2026-11
       - company: 3GPP
         position: "Contributor, SA2 #176"
         location: Prague, Czechia
@@ -72,6 +76,10 @@ cv:
         position: "Participant, SA2 #175 (in person)"
         location: Dalian, China
         date: 2026-05
+      - company: AI-RAN Alliance
+        position: "Participant, Member Meeting (in person)"
+        location: Boston, MA, USA
+        date: 2025-11
       - company: MCNL, Ewha Womans University
         position: Undergraduate Research Intern (V2X)
         location: Seoul, Korea
