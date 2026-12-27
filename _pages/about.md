@@ -28,7 +28,7 @@ I am **Serae Kim** (김세래), a Ph.D. candidate in Electrical and Computer Eng
 
 I build cellular systems in which applications, the radio access network (RAN), and compute work together end to end. Removing one bottleneck often just moves the problem elsewhere: a network can have spare capacity while an application still misses its deadline, or have GPUs installed that are too costly to provision well. I design the interfaces that let each part keep control of its own resources while improving the outcome for the whole system.
 
-My thesis, *Cellular RANs as Coordination Substrates*, develops this idea along three lines:
+My current research interests are:
 
 - **Application-aware scheduling.** Using what applications actually need, such as the delivery deadline of a complete data unit, to drive radio scheduling.
 - **Compute-first radio.** Planning and controlling the compute that virtualized RANs run on, together with the radio itself.
