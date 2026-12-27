@@ -5,6 +5,14 @@
   .publications ol.bibliography li .abbr abbr.badge { background-color: var(--global-theme-color) !important; color: var(--global-card-bg-color) !important; font-size: 0.8rem; }
   .publications .bibtex pre, .publications .bibtex pre span { color: var(--global-text-color) !important; }
   .publications .bibtex pre .nc { color: var(--global-theme-color) !important; }
+  /* Paper groups: tab:blue, tab:orange, tab:green */
+  :root { --pub-selected: #1f77b4; --pub-international: #ff7f0e; --pub-domestic: #2ca02c; }
+  .pub-selected { --pub-color: var(--pub-selected); }
+  .pub-international { --pub-color: var(--pub-international); }
+  .pub-domestic { --pub-color: var(--pub-domestic); }
+  .pub-group > h2 { margin: 2.5rem 0 0.75rem; padding-left: 0.7rem; border-left: 6px solid var(--pub-color); font-size: 1.7rem; }
+  .publications ol.bibliography li .abbr abbr.badge { background-color: var(--pub-color, var(--global-theme-color)) !important; color: #fff !important; }
   .publications::before { content: "* Corresponding author"; display: block; margin-bottom: 0.75rem; font-size: 0.85rem; color: var(--global-text-color-light); }
+  .pub-domestic .publications::before { content: "Written in Korean. * Corresponding author"; }
   .navbar-brand.title { font-weight: 700 !important; }
 </style>

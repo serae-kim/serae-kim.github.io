@@ -10,7 +10,7 @@ profile:
   image: prof_pic.jpg
   image_circular: false
 
-selected_papers: true
+selected_papers: false # the three paper groups below replace it
 social: false # icons are shown next to the name instead
 
 announcements:
@@ -38,3 +38,7 @@ As applications, end devices, networks, and compute platforms become increasingl
 I work toward this vision in cellular RANs, where real-time requirements, standardized protocol stacks, and shared compute make such cross-boundary design both consequential and challenging. My research interests include **RAN cloudification**, **cellular systems**, and **AI infrastructure**.
 
 I'm always glad to talk about these topics. The best way to reach me is by email at [seraekim@snu.ac.kr](mailto:seraekim@snu.ac.kr).
+
+<div style="clear: both"></div>
+
+{% include paper-groups.liquid %}

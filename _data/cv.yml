@@ -30,18 +30,6 @@ cv:
         publisher: ACM CoNEXT (Proceedings of the ACM on Networking)
         releaseDate: 2025-11
         summary: "Sunghyun Jin, **Serae Kim**, Sangtae Ha\\*, Kyunghan Lee\\*"
-      - title: Co-Scheduling of Radio and Computing Resources for Resource-Efficient Latency Guarantee in 6G
-        publisher: IEEE CloudNet Workshop, pp. 472-476
-        releaseDate: "2023"
-        summary: "Sunghyun Jin, **Serae Kim**, Kyunghan Lee\\*"
-      - title: Towards Enabling Performance-Guaranteed Slice Management and Orchestration in 6G
-        publisher: EuCNC & 6G Summit, pp. 729-734
-        releaseDate: "2023"
-        summary: "**Serae Kim**, Sunghyun Jin, Junseon Kim, Kyunghan Lee\\*"
-      - title: Channel-Adaptive Resource Allocation Architecture for Resource-Efficient RAN Slicing
-        publisher: ICTC, pp. 1523-1525
-        releaseDate: "2022"
-        summary: "**Serae Kim**, Sunghyun Jin, Junseon Kim, Kyunghan Lee\\*"
 
     Experience:
       - company: 6G Vision Fest 2026
@@ -77,14 +65,6 @@ cv:
       - name: Compute platforms
         keywords: ["Intel Xeon", "NVIDIA GH200", "NVIDIA DGX Spark"]
 
-    Honors and Awards:
-      - title: Encouragement Award, KICS Fall Undergraduate Paper Competition, 2019
-        awarder: Korean Institute of Communications and Information Sciences (KICS)
-        summary: "For *A Study on Measuring the Distribution of Mobile Nodes Capable of Data Delivery by Transmit Power*"
-      - title: Merit-Based Admission Scholarship, 2017
-        awarder: Ewha Womans University
-        summary: Full tuition for one year, awarded for outstanding early admission
-
     Talks:
       - bullet: "Invited talk, Fibrolan Annual Sales Meeting, Israel (online), January 2027."
       - bullet: "NXC Lab featured on *Golden Compass* (황금나침반), YTN, Korea, November 2026. [Video](https://youtu.be/aS2BxmvkFlc)"
@@ -94,7 +74,12 @@ cv:
       - bullet: "Teaching Assistant, Design of Network Protocols with Experiments, Seoul National University, Fall 2023"
       - bullet: "Teaching Assistant, Data Structure, Seoul National University, Fall 2022"
 
-    Domestic Conference Papers (in Korean):
+    International Publications:
+      - bullet: "Sunghyun Jin, **Serae Kim**, Kyunghan Lee\\*. *Co-Scheduling of Radio and Computing Resources for Resource-Efficient Latency Guarantee in 6G.* IEEE CloudNet Workshop, pp. 472-476, 2023."
+      - bullet: "**Serae Kim**, Sunghyun Jin, Junseon Kim, Kyunghan Lee\\*. *Towards Enabling Performance-Guaranteed Slice Management and Orchestration in 6G.* EuCNC & 6G Summit, pp. 729-734, 2023."
+      - bullet: "**Serae Kim**, Sunghyun Jin, Junseon Kim, Kyunghan Lee\\*. *Channel-Adaptive Resource Allocation Architecture for Resource-Efficient RAN Slicing.* ICTC, pp. 1523-1525, 2022."
+
+    Domestic Publications:
       - bullet: "**Serae Kim**, Sunghyun Jin, Taehun Kim, Kyunghan Lee\\*. *A Customized Radio Resource Scheduling Framework for Stable Application-Level Delay Guarantees under Wireless Channel Variation.* KICS, 2025."
       - bullet: "Sunghyun Jin, **Serae Kim**, Kyunghan Lee\\*. *Resource-Efficient Radio Resource Allocation for Application Performance Guarantees.* KICS, 2023."
       - bullet: "**Serae Kim**, Sunghyun Jin, Kyunghan Lee\\*. *Radio Resource Allocation for Application Performance Guarantees Using Application-Level Information.* JCCI, 2023."
@@ -123,3 +108,11 @@ cv:
       - bullet: "Kyunghan Lee, **Serae Kim**, Sunghyun Jin. *OAI-Based RRM Software for Resource-Efficiently Meeting Network Transfer-Time Requirements.* 2024."
       - bullet: "Kyunghan Lee, **Serae Kim**. *Simulator for Channel-Adaptive Resource Allocation in Radio Access Networks.* 2022."
       - bullet: "Jungmin Kwon, Misun Yu, Minkyung Kim, **Serae Kim**, Hyunggon Park. *Simulator for Measuring the Distribution of Mobile Nodes Capable of Data Delivery by Transmit Power.* C-2019-035663, 2019."
+
+    Honors and Awards:
+      - title: Encouragement Award, KICS Fall Undergraduate Paper Competition, 2019
+        awarder: Korean Institute of Communications and Information Sciences (KICS)
+        summary: "For *A Study on Measuring the Distribution of Mobile Nodes Capable of Data Delivery by Transmit Power*"
+      - title: Merit-Based Admission Scholarship, 2017
+        awarder: Ewha Womans University
+        summary: Full tuition for one year, awarded for outstanding early admission

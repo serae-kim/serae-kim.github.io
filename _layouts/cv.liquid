@@ -22,7 +22,13 @@ layout: default
   .post-title a[href$=".pdf"]::after { content: "Download PDF"; }
   .post-title a[href$=".pdf"]:hover { opacity: 0.85; text-decoration: none; }
   /* Meaning of the * mark in the paper lists */
-  #publications + .card > h3::after, #domestic-conference-papers-in-korean + .card > h3::after { content: "* Corresponding author"; display: block; margin-top: 0.3rem; font-size: 0.85rem; color: var(--global-text-color-light); }
+  #publications + .card > h3::after, #international-publications + .card > h3::after, #domestic-publications + .card > h3::after { content: "* Corresponding author"; display: block; margin-top: 0.3rem; font-size: 0.85rem; color: var(--global-text-color-light); }
+  #domestic-publications + .card > h3::after { content: "Written in Korean. * Corresponding author"; }
+  /* Paper groups in the same colors as the publications page */
+  #publications + .card { --pub-color: var(--pub-selected); }
+  #international-publications + .card { --pub-color: var(--pub-international); }
+  #domestic-publications + .card { --pub-color: var(--pub-domestic); }
+  #publications + .card > h3, #international-publications + .card > h3, #domestic-publications + .card > h3 { padding-left: 0.7rem; border-left: 6px solid var(--pub-color); }
   /* Same left edge for Skills and Honors as for the other lists */
   .cv .skill-item { margin-left: 40px; padding: 0.35rem 0 !important; }
   .cv #honors-and-awards + .card .row > div { padding-left: 0; }
@@ -36,6 +42,8 @@ layout: default
 {% if site.plugins contains 'al_folio_cv' and cv_feature_enabled %}
   {% comment %} The plugin always puts Experience first. Move it after Publications, right before Skills. {% endcomment %}
   {% capture cv_html %}{% al_folio_cv_render %}{% endcapture %}
+  {% comment %} The plugin needs the section key "Publications" in cv.yml; show a clearer title on the page. {% endcomment %}
+  {% assign cv_html = cv_html | replace: ">Publications</h3>", ">Selected Publications</h3>" %}
   {% assign mark_exp = '<a class="anchor" id="experience"></a>' %}
   {% assign mark_edu = '<a class="anchor" id="education"></a>' %}
   {% assign mark_skl = '<a class="anchor" id="skills"></a>' %}

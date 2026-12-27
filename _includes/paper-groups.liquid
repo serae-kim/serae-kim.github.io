@@ -1,0 +1,13 @@
+{% comment %} Papers in three groups. The group of each paper is "category" in _bibliography/papers.bib. {% endcomment %}
+<div class="pub-group pub-selected">
+  <h2>Selected Publications</h2>
+  <div class="publications">{% bibliography --group_by none --query @*[category=selected]* %}</div>
+</div>
+<div class="pub-group pub-international">
+  <h2>International Publications</h2>
+  <div class="publications">{% bibliography --group_by none --query @*[category=international]* %}</div>
+</div>
+<div class="pub-group pub-domestic">
+  <h2>Domestic Publications</h2>
+  <div class="publications">{% bibliography --group_by none --query @*[category=domestic]* %}</div>
+</div>
