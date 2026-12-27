@@ -31,8 +31,8 @@ cv:
         publisher: ACM CoNEXT (Proceedings of the ACM on Networking)
         releaseDate: 2025-11
         summary: "S. Jin, **S. Kim**, S. Ha, K. Lee"
-      - title: Co-scheduling of Radio and Computing Resource for Resource-Efficient Latency Guarantee in 6G
-        publisher: CloudNet Workshop
+      - title: Co-Scheduling of Radio and Computing Resources for Resource-Efficient Latency Guarantee in 6G
+        publisher: IEEE CloudNet Workshop, pp. 472-476
         releaseDate: "2023"
         summary: "S. Jin, **S. Kim**, K. Lee"
       - title: Towards Enabling Performance-Guaranteed Slice Management and Orchestration in 6G
