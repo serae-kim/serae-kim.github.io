@@ -84,26 +84,27 @@ cv:
 
     Talks:
       - bullet: "Invited talk, Fibrolan Annual Sales Meeting, Israel (online), January 2027."
-      - bullet: "Guest, *Golden Compass* (황금나침반), YTN, Korea. [Video](https://youtu.be/aS2BxmvkFlc)"
+      - bullet: "NxC Lab featured on *Golden Compass* (황금나침반), YTN, Korea, November 2026. [Video](https://youtu.be/aS2BxmvkFlc)"
+      - bullet: "Talk, A3 Foresight Program, Beijing, China, 2024."
 
     Patent Applications (International):
-      - bullet: "Method and Apparatus for Energy-Efficient Radio and Computing Resource Allocation for AI Services in RAN. PCT/KR2026/015083, filed 2026."
+      - bullet: "K. Lee, S. Jin, **S. Kim**. *Method and Apparatus for Energy-Efficient Radio and Computing Resource Allocation for AI Services in RAN.* PCT/KR2026/015083, filed 2026."
 
     Patent Applications (Korea):
-      - bullet: "RAN Compute Timing and Workload Control on Shared Computing Infrastructure. 10-2026-0250914, filed 2026."
-      - bullet: "Energy-Efficient Radio and Computing Resource Allocation for AI Services in RAN. 10-2025-0143071, filed 2025."
-      - bullet: "Method and Electronic Device for MAC Scheduling in Wireless Communication. 10-2025-0119318, filed 2025."
-      - bullet: "Method and Electronic Device for MAC Scheduling in Wireless Communication. 10-2025-0101399, filed 2025."
-      - bullet: "Shared Memory Space for Meeting Application Latency through Joint Control of Edge Servers and O-RAN. 10-2024-0167121, filed 2024."
-      - bullet: "Mobile Network Architecture for Combining Distributed O-RAN Functions with Cloud-Based Applications. 10-2024-0167137, filed 2024."
-      - bullet: "Method and Apparatus for Slice Resource Scheduling in Radio Access Networks. 10-2023-0183230, filed 2023."
-      - bullet: "Method and Apparatus for Per-Slice Radio Resource Allocation. 10-2023-0172222, filed 2023."
-      - bullet: "Cooperative Scheduling of Radio and Computing Resources for Application-Level Performance Guarantees. 10-2023-0163850, filed 2023."
-      - bullet: "Radio Resource Allocation for Guaranteeing Application Service Performance. 10-2023-0160582, filed 2023."
+      - bullet: "K. Lee, **S. Kim**, S. Jin. *RAN Compute Timing and Workload Control on Shared Computing Infrastructure.* 10-2026-0250914, filed 2026."
+      - bullet: "K. Lee, S. Jin, **S. Kim**. *Energy-Efficient Radio and Computing Resource Allocation for AI Services in RAN.* 10-2025-0143071, filed 2025."
+      - bullet: "K. Lee, S. Jin, **S. Kim**, C. Lee. *Method and Electronic Device for MAC Scheduling in Wireless Communication.* 10-2025-0119318, filed 2025."
+      - bullet: "K. Lee, S. Jin, **S. Kim**, C. Lee. *Method and Electronic Device for MAC Scheduling in Wireless Communication.* 10-2025-0101399, filed 2025."
+      - bullet: "K. Lee, S. Jin, **S. Kim**. *Shared Memory Space for Meeting Application Latency through Joint Control of Edge Servers and O-RAN.* 10-2024-0167121, filed 2024."
+      - bullet: "K. Lee, S. Jin, **S. Kim**. *Mobile Network Architecture for Combining Distributed O-RAN Functions with Cloud-Based Applications.* 10-2024-0167137, filed 2024."
+      - bullet: "K. Lee, **S. Kim**. *Method and Apparatus for Slice Resource Scheduling in Radio Access Networks.* 10-2023-0183230, filed 2023."
+      - bullet: "K. Lee, **S. Kim**. *Method and Apparatus for Per-Slice Radio Resource Allocation.* 10-2023-0172222, filed 2023."
+      - bullet: "K. Lee, S. Jin, **S. Kim**. *Cooperative Scheduling of Radio and Computing Resources for Application-Level Performance Guarantees.* 10-2023-0163850, filed 2023."
+      - bullet: "K. Lee, **S. Kim**, S. Jin. *Radio Resource Allocation for Guaranteeing Application Service Performance.* 10-2023-0160582, filed 2023."
 
     Software Registrations (Korea):
-      - bullet: "Application-Network Programmable Interface for Determining Network Priority and Recomputation Level from High-Level Application Requests. 2026."
-      - bullet: "gNB-Side DNN Inference Dispatch Controller for Cooperative Operation of RAN and MEC. 2026."
-      - bullet: "OAI-Based RRM Software for Resource-Efficiently Meeting Network Transfer-Time Requirements. 2024."
-      - bullet: "Simulator for Channel-Adaptive Resource Allocation in Radio Access Networks. 2022."
-      - bullet: "Simulator for Measuring the Distribution of Mobile Nodes Capable of Data Delivery by Transmit Power. C-2019-035663, 2019."
+      - bullet: "K. Lee, **S. Kim**, S. Jin, C. Park, D. Yang. *Application-Network Programmable Interface for Determining Network Priority and Recomputation Level from High-Level Application Requests.* 2026."
+      - bullet: "S. Jin, **S. Kim**. *gNB-Side DNN Inference Dispatch Controller for Cooperative Operation of RAN and MEC.* 2026."
+      - bullet: "K. Lee, **S. Kim**, S. Jin. *OAI-Based RRM Software for Resource-Efficiently Meeting Network Transfer-Time Requirements.* 2024."
+      - bullet: "K. Lee, **S. Kim**. *Simulator for Channel-Adaptive Resource Allocation in Radio Access Networks.* 2022."
+      - bullet: "J. Kwon, M. Yu, M. Kim, **S. Kim**, H. Park. *Simulator for Measuring the Distribution of Mobile Nodes Capable of Data Delivery by Transmit Power.* C-2019-035663, 2019."
