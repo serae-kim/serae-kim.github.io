@@ -20,6 +20,8 @@ latest_posts:
   enabled: false
 ---
 
+{% include site-colors.liquid %}
+
 <style>
   .post-header { display: flex; flex-wrap: wrap; align-items: center; column-gap: 1rem; }
   .post-header .post-title { margin-bottom: 0; font-weight: 700; }
@@ -27,13 +29,12 @@ latest_posts:
   .name-icons { display: inline-flex; gap: 0.7rem; font-size: 1.4rem; line-height: 1; }
   .name-icons a, .name-icons a:hover { text-decoration: none; }
   .name-sub { flex-basis: 100%; margin: 0.4rem 0 1rem; }
-  .publications ol.bibliography li .abbr abbr.badge { background-color: #f09e39 !important; color: #222 !important; }
 </style>
 
-Hello! I'm a Ph.D. candidate in Electrical and Computer Engineering at Seoul National University, advised by Prof. Kyunghan Lee in the [Networked Computing Lab (NxC)](https://nxc.snu.ac.kr/home).
+Hello! I'm a Ph.D. candidate in Electrical and Computer Engineering at Seoul National University, advised by Prof. Kyunghan Lee in the [Networked Computing Lab (NXC)](https://nxc.snu.ac.kr/home).
 
 As applications, end devices, networks, and compute platforms become increasingly interconnected, the boundaries that once separated them can no longer be treated as fixed. I see cellular networks as part of the AI infrastructure that is emerging from this shift, and I envision systems that coordinate across these layers to meet changing needs, rather than optimizing each in isolation.
 
 I work toward this vision in cellular RANs, where real-time requirements, standardized protocol stacks, and shared compute make such cross-boundary design both consequential and challenging. My research interests include **AI infrastructure**, **cellular systems**, and **RAN cloudification**.
 
-I'm always glad to talk about these topics. The best way to reach me is [email](mailto:seraekim@snu.ac.kr).
+I'm always glad to talk about these topics. The best way to reach me is by email at [seraekim@snu.ac.kr](mailto:seraekim@snu.ac.kr).
