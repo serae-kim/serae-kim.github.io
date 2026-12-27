@@ -1,0 +1,3 @@
+# Temporary: blocks search engines. To go public, delete the "/" after Disallow:
+User-agent: *
+Disallow: /
