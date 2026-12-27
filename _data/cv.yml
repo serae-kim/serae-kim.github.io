@@ -26,28 +26,28 @@ cv:
       - title: "AppRAN: Lookahead Scheduling for Timely Delivery of Application Data Units in O-RAN"
         publisher: IEEE INFOCOM (to appear)
         releaseDate: "2027"
-        summary: "**S. Kim**, S. Jin, C. Joe-Wong, K. Lee"
+        summary: "**Serae Kim**, Sunghyun Jin, Carlee Joe-Wong, Kyunghan Lee"
       - title: End-to-End Coordination of RAN and Edge Server for Latency-Critical Inference Serving over Cellular Networks
         publisher: ACM CoNEXT (Proceedings of the ACM on Networking)
         releaseDate: 2025-11
-        summary: "S. Jin, **S. Kim**, S. Ha, K. Lee"
+        summary: "Sunghyun Jin, **Serae Kim**, Sangtae Ha, Kyunghan Lee"
       - title: Co-Scheduling of Radio and Computing Resources for Resource-Efficient Latency Guarantee in 6G
         publisher: IEEE CloudNet Workshop, pp. 472-476
         releaseDate: "2023"
-        summary: "S. Jin, **S. Kim**, K. Lee"
+        summary: "Sunghyun Jin, **Serae Kim**, Kyunghan Lee"
       - title: Towards Enabling Performance-Guaranteed Slice Management and Orchestration in 6G
         publisher: EuCNC & 6G Summit, pp. 729-734
         releaseDate: "2023"
-        summary: "**S. Kim**, S. Jin, J. Kim, K. Lee"
+        summary: "**Serae Kim**, Sunghyun Jin, Junseon Kim, Kyunghan Lee"
       - title: Channel-Adaptive Resource Allocation Architecture for Resource-Efficient RAN Slicing
         publisher: ICTC, pp. 1523-1525
         releaseDate: "2022"
-        summary: "**S. Kim**, S. Jin, J. Kim, K. Lee"
+        summary: "**Serae Kim**, Sunghyun Jin, Junseon Kim, Kyunghan Lee"
 
     Domestic Conference Papers (in Korean):
-      - bullet: "**S. Kim**, S. Jin, T. Kim, K. Lee. *A Customized Radio Resource Scheduling Framework for Stable Application-Level Delay Guarantees under Wireless Channel Variation.* KICS, 2025."
-      - bullet: "S. Jin, **S. Kim**, K. Lee. *Resource-Efficient Radio Resource Allocation for Application Performance Guarantees.* KICS, 2023."
-      - bullet: "**S. Kim**, S. Jin, K. Lee. *Radio Resource Allocation for Application Performance Guarantees Using Application-Level Information.* JCCI, 2023."
+      - bullet: "**Serae Kim**, Sunghyun Jin, Taehun Kim, Kyunghan Lee. *A Customized Radio Resource Scheduling Framework for Stable Application-Level Delay Guarantees under Wireless Channel Variation.* KICS, 2025."
+      - bullet: "Sunghyun Jin, **Serae Kim**, Kyunghan Lee. *Resource-Efficient Radio Resource Allocation for Application Performance Guarantees.* KICS, 2023."
+      - bullet: "**Serae Kim**, Sunghyun Jin, Kyunghan Lee. *Radio Resource Allocation for Application Performance Guarantees Using Application-Level Information.* JCCI, 2023."
 
     Honors and Awards:
       - title: Encouragement Award, KICS Fall Undergraduate Paper Competition
@@ -88,23 +88,23 @@ cv:
       - bullet: "Talk, A3 Foresight Program, Beijing, China, 2024."
 
     Patent Applications (International):
-      - bullet: "K. Lee, S. Jin, **S. Kim**. *Method and Apparatus for Energy-Efficient Radio and Computing Resource Allocation for AI Services in RAN.* PCT/KR2026/015083, filed 2026."
+      - bullet: "Kyunghan Lee, Sunghyun Jin, **Serae Kim**. *Method and Apparatus for Energy-Efficient Radio and Computing Resource Allocation for AI Services in RAN.* PCT/KR2026/015083, filed 2026."
 
     Patent Applications (Korea):
-      - bullet: "K. Lee, **S. Kim**, S. Jin. *RAN Compute Timing and Workload Control on Shared Computing Infrastructure.* 10-2026-0250914, filed 2026."
-      - bullet: "K. Lee, S. Jin, **S. Kim**. *Energy-Efficient Radio and Computing Resource Allocation for AI Services in RAN.* 10-2025-0143071, filed 2025."
-      - bullet: "K. Lee, S. Jin, **S. Kim**, C. Lee. *Method and Electronic Device for MAC Scheduling in Wireless Communication.* 10-2025-0119318, filed 2025."
-      - bullet: "K. Lee, S. Jin, **S. Kim**, C. Lee. *Method and Electronic Device for MAC Scheduling in Wireless Communication.* 10-2025-0101399, filed 2025."
-      - bullet: "K. Lee, S. Jin, **S. Kim**. *Shared Memory Space for Meeting Application Latency through Joint Control of Edge Servers and O-RAN.* 10-2024-0167121, filed 2024."
-      - bullet: "K. Lee, S. Jin, **S. Kim**. *Mobile Network Architecture for Combining Distributed O-RAN Functions with Cloud-Based Applications.* 10-2024-0167137, filed 2024."
-      - bullet: "K. Lee, **S. Kim**. *Method and Apparatus for Slice Resource Scheduling in Radio Access Networks.* 10-2023-0183230, filed 2023."
-      - bullet: "K. Lee, **S. Kim**. *Method and Apparatus for Per-Slice Radio Resource Allocation.* 10-2023-0172222, filed 2023."
-      - bullet: "K. Lee, S. Jin, **S. Kim**. *Cooperative Scheduling of Radio and Computing Resources for Application-Level Performance Guarantees.* 10-2023-0163850, filed 2023."
-      - bullet: "K. Lee, **S. Kim**, S. Jin. *Radio Resource Allocation for Guaranteeing Application Service Performance.* 10-2023-0160582, filed 2023."
+      - bullet: "Kyunghan Lee, **Serae Kim**, Sunghyun Jin. *RAN Compute Timing and Workload Control on Shared Computing Infrastructure.* 10-2026-0250914, filed 2026."
+      - bullet: "Kyunghan Lee, Sunghyun Jin, **Serae Kim**. *Energy-Efficient Radio and Computing Resource Allocation for AI Services in RAN.* 10-2025-0143071, filed 2025."
+      - bullet: "Kyunghan Lee, Sunghyun Jin, **Serae Kim**, Changmin Lee. *Method and Electronic Device for MAC Scheduling in Wireless Communication.* 10-2025-0119318, filed 2025."
+      - bullet: "Kyunghan Lee, Sunghyun Jin, **Serae Kim**, Changmin Lee. *Method and Electronic Device for MAC Scheduling in Wireless Communication.* 10-2025-0101399, filed 2025."
+      - bullet: "Kyunghan Lee, Sunghyun Jin, **Serae Kim**. *Shared Memory Space for Meeting Application Latency through Joint Control of Edge Servers and O-RAN.* 10-2024-0167121, filed 2024."
+      - bullet: "Kyunghan Lee, Sunghyun Jin, **Serae Kim**. *Mobile Network Architecture for Combining Distributed O-RAN Functions with Cloud-Based Applications.* 10-2024-0167137, filed 2024."
+      - bullet: "Kyunghan Lee, **Serae Kim**. *Method and Apparatus for Slice Resource Scheduling in Radio Access Networks.* 10-2023-0183230, filed 2023."
+      - bullet: "Kyunghan Lee, **Serae Kim**. *Method and Apparatus for Per-Slice Radio Resource Allocation.* 10-2023-0172222, filed 2023."
+      - bullet: "Kyunghan Lee, Sunghyun Jin, **Serae Kim**. *Cooperative Scheduling of Radio and Computing Resources for Application-Level Performance Guarantees.* 10-2023-0163850, filed 2023."
+      - bullet: "Kyunghan Lee, **Serae Kim**, Sunghyun Jin. *Radio Resource Allocation for Guaranteeing Application Service Performance.* 10-2023-0160582, filed 2023."
 
     Software Registrations (Korea):
-      - bullet: "K. Lee, **S. Kim**, S. Jin, C. Park, D. Yang. *Application-Network Programmable Interface for Determining Network Priority and Recomputation Level from High-Level Application Requests.* 2026."
-      - bullet: "S. Jin, **S. Kim**. *gNB-Side DNN Inference Dispatch Controller for Cooperative Operation of RAN and MEC.* 2026."
-      - bullet: "K. Lee, **S. Kim**, S. Jin. *OAI-Based RRM Software for Resource-Efficiently Meeting Network Transfer-Time Requirements.* 2024."
-      - bullet: "K. Lee, **S. Kim**. *Simulator for Channel-Adaptive Resource Allocation in Radio Access Networks.* 2022."
-      - bullet: "J. Kwon, M. Yu, M. Kim, **S. Kim**, H. Park. *Simulator for Measuring the Distribution of Mobile Nodes Capable of Data Delivery by Transmit Power.* C-2019-035663, 2019."
+      - bullet: "Kyunghan Lee, **Serae Kim**, Sunghyun Jin, Chanjeong Park, DongGyu Yang. *Application-Network Programmable Interface for Determining Network Priority and Recomputation Level from High-Level Application Requests.* 2026."
+      - bullet: "Sunghyun Jin, **Serae Kim**. *gNB-Side DNN Inference Dispatch Controller for Cooperative Operation of RAN and MEC.* 2026."
+      - bullet: "Kyunghan Lee, **Serae Kim**, Sunghyun Jin. *OAI-Based RRM Software for Resource-Efficiently Meeting Network Transfer-Time Requirements.* 2024."
+      - bullet: "Kyunghan Lee, **Serae Kim**. *Simulator for Channel-Adaptive Resource Allocation in Radio Access Networks.* 2022."
+      - bullet: "Jungmin Kwon, Misun Yu, Minkyung Kim, **Serae Kim**, Hyunggon Park. *Simulator for Measuring the Distribution of Mobile Nodes Capable of Data Delivery by Transmit Power.* C-2019-035663, 2019."
