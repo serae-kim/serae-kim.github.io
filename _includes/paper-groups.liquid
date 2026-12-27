@@ -3,6 +3,7 @@
   <h2>Selected Publications</h2>
   <div class="publications">{% bibliography --group_by none --query @*[category=selected]* %}</div>
 </div>
+{% unless include.only == "selected" %}
 <div class="pub-group pub-international">
   <h2>International Publications</h2>
   <div class="publications">{% bibliography --group_by none --query @*[category=international]* %}</div>
@@ -11,3 +12,4 @@
   <h2>Domestic Publications</h2>
   <div class="publications">{% bibliography --group_by none --query @*[category=domestic]* %}</div>
 </div>
+{% endunless %}

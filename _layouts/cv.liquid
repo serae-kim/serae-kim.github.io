@@ -29,6 +29,13 @@ layout: default
   #international-publications + .card { --pub-color: var(--pub-international); }
   #domestic-publications + .card { --pub-color: var(--pub-domestic); }
   #publications + .card > h3, #international-publications + .card > h3, #domestic-publications + .card > h3 { padding-left: 0.7rem; border-left: 6px solid var(--pub-color); }
+  /* Education */
+  .cv .edu-list { margin-left: 40px; font-size: 0.95rem; }
+  .cv .edu-item { padding: 0.5rem 0; line-height: 1.6; }
+  .cv .edu-item strong { font-weight: 700; }
+  .cv .edu-degree { display: flex; flex-wrap: wrap; justify-content: space-between; column-gap: 1rem; }
+  @media (min-width: 768px) { .cv .edu-degree { flex-wrap: nowrap; } }
+  .cv .edu-date { white-space: nowrap; }
   /* Same left edge for Skills and Honors as for the other lists */
   .cv .skill-item { margin-left: 40px; padding: 0.35rem 0 !important; }
   .cv #honors-and-awards + .card .row > div { padding-left: 0; }
@@ -51,7 +58,26 @@ layout: default
     {% assign part_a = cv_html | split: mark_exp %}
     {% assign part_b = part_a[1] | split: mark_edu %}
     {% assign part_c = part_b[1] | split: mark_skl %}
-    {{ part_a[0] }}{{ mark_edu }}{{ part_c[0] }}{{ mark_exp }}{{ part_b[0] }}{{ mark_skl }}{{ part_c[1] }}
+    {% comment %} Education has its own layout: school and place, then degree with dates on the right, then details. {% endcomment %}
+    {% assign mark_pub = '<a class="anchor" id="publications"></a>' %}
+    {% assign part_d = part_c[0] | split: mark_pub %}
+    {{ part_a[0] }}{{ mark_edu }}
+    <div class="card mt-3 p-3">
+      <h3 class="card-title font-weight-medium">Education</h3>
+      <div class="edu-list">
+        {% for e in site.data.cv.cv.sections.Education %}
+          <div class="edu-item">
+            <div><strong>{{ e.institution }}</strong>, {{ e.location }}</div>
+            <div class="edu-degree">
+              <span>{{ e.studyType }} in {{ e.area }}</span>
+              <span class="edu-date">{{ e.start_date | append: "-01" | date: "%b %Y" }} – {% if e.end_date %}{{ e.end_date | append: "-01" | date: "%b %Y" }}{% else %}present{% endif %}</span>
+            </div>
+            {% for h in e.highlights %}<div>{{ h }}</div>{% endfor %}
+          </div>
+        {% endfor %}
+      </div>
+    </div>
+    {{ mark_pub }}{{ part_d[1] }}{{ mark_exp }}{{ part_b[0] }}{{ mark_skl }}{{ part_c[1] }}
   {% else %}
     {{ cv_html }}
   {% endif %}

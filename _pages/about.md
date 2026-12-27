@@ -10,7 +10,7 @@ profile:
   image: prof_pic.jpg
   image_circular: false
 
-selected_papers: false # the three paper groups below replace it
+selected_papers: false # the Selected Publications list below replaces it
 social: false # icons are shown next to the name instead
 
 announcements:
@@ -41,4 +41,4 @@ I'm always glad to talk about these topics. The best way to reach me is by email
 
 <div style="clear: both"></div>
 
-{% include paper-groups.liquid %}
+{% include paper-groups.liquid only="selected" %}
