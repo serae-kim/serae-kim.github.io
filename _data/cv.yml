@@ -58,6 +58,10 @@ cv:
         awarder: Korean Institute of Communications and Information Sciences (KICS)
 
     Experience:
+      - company: 6G Vision Fest 2026
+        position: "Live Demonstration, 6G AI API"
+        location: Incheon, Korea
+        date: 2026-12
       - company: 3GPP
         position: "Contributor, SA2 #176"
         location: Prague, Czechia
@@ -76,7 +80,7 @@ cv:
         date: 2022-09
 
     Systems and Demonstrations:
-      - bullet: "**End-to-end NVIDIA Aerial testbed.** Coordinated multiple vendors to bring up the lab's end-to-end testbed, and demonstrated it live at 6G Vision Festa."
+      - bullet: "**End-to-end NVIDIA Aerial testbed.** Coordinated multiple vendors to bring up the lab's end-to-end testbed."
 
     Invited Talks:
       - bullet: "Fibrolan Annual Sales Meeting, Israel (online), January 2027."
