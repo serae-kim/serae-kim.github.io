@@ -1,0 +1,37 @@
+% Serae Kim, Curriculum Vitae
+% Overleaf: compiles with the default compiler (pdfLaTeX).
+% Content is in sections/, design is in cvstyle.sty.
+\documentclass[10pt]{article}
+\usepackage{cvstyle}
+\hypersetup{pdftitle={Serae Kim, Curriculum Vitae}, pdfauthor={Serae Kim}}
+
+\begin{document}
+
+% ---- Header ------------------------------------------------------------
+\begin{center}
+  {\fontsize{25}{30}\selectfont\bfseries\color{cvblue} Serae Kim}\\[0.7em]
+  {\color{cvblue}%
+    \faMapMarker*~Seoul, Korea\quad
+    \faEnvelope~\href{mailto:seraekim@snu.ac.kr}{seraekim@snu.ac.kr}\quad
+    \faLink~\href{https://serae-kim.github.io}{serae-kim.github.io}\quad
+    \faLinkedin~\href{https://www.linkedin.com/in/serae-kim-a43601241}{LinkedIn}\quad
+    \faGithub~\href{https://github.com/serae-kim}{serae-kim}\quad
+    \faGraduationCap~\href{https://scholar.google.com/citations?user=Aki_t3oAAAAJ}{Google Scholar}}
+\end{center}
+
+% ---- Sections: reorder, or put % in front of a line to hide it ----------
+\input{sections/interests}
+\input{sections/education}
+\input{sections/publications}
+\input{sections/experience}
+\input{sections/skills}
+\input{sections/talks}
+\input{sections/teaching}
+\input{sections/international}
+\input{sections/domestic}
+\input{sections/patents}
+\input{sections/software}
+\input{sections/awards}
+% \input{sections/references}  % fill in sections/references.tex, then remove the first %
+
+\end{document}
