@@ -3,7 +3,6 @@ cv:
   label: Ph.D. Candidate, Seoul National University
   email: seraekim@snu.ac.kr
   location: Seoul, Korea
-  summary: Ph.D. candidate working on cellular RAN systems that coordinate applications, radio, and compute end to end.
 
   sections:
     Education:
@@ -60,8 +59,8 @@ cv:
         location: Incheon, Korea
         date: 2026-12
         highlights:
-          - "Demonstrated a 6G AI API live on the lab's end-to-end NVIDIA Aerial testbed"
-          - "Coordinated multiple vendors to bring up the testbed"
+          - "Demonstrated a 6G AI API live on site, over the air (5G NR band n79)"
+          - "Coordinated multiple vendors to bring up the lab's end-to-end testbed"
       - company: AI-RAN Alliance
         position: "Participant, All-Member Meeting (in person)"
         location: Seoul, Korea

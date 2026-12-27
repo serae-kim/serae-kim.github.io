@@ -1,0 +1,35 @@
+---
+layout: default
+---
+<style>
+  /* Keep years, places and titles aligned in every CV section */
+  .cv ul.list-group > li.list-group-item { list-style: none; }
+  .cv ul.list-group > li.list-group-item::before,
+  .cv ul.list-group > li.list-group-item::marker { content: none; }
+  .cv .row > .text-center { text-align: left !important; }
+  .cv .date-column { transform: none; }
+  .cv table.table-cv { width: auto; margin: 0; border: 0; border-collapse: collapse; }
+  .cv table.table-cv tr,
+  .cv table.table-cv td { border: 0 !important; padding: 0; text-align: left; }
+  .cv table.table-cv .badge { display: inline-block; text-align: center; }
+  .cv p.location { margin: 0.3rem 0 0; }
+  .cv .row h6.title { margin-top: 0; }
+  .cv ul.list-group > li.list-group-item { padding-top: 0.6rem !important; padding-bottom: 0.6rem !important; }
+  .cv ul.items { margin-bottom: 0; }
+</style>
+
+{% assign cv_feature_enabled = site.al_folio.features.cv.enabled | default: true %}
+
+{% if site.plugins contains 'al_folio_cv' and cv_feature_enabled %}
+  {% al_folio_cv_render %}
+{% else %}
+  <div class="post">
+    <header class="post-header">
+      <h1 class="post-title">{{ page.title }}</h1>
+      <p class="post-description">CV rendering is unavailable.</p>
+    </header>
+    <article>
+      <p>Enable the <code>al_folio_cv</code> plugin and set <code>al_folio.features.cv.enabled: true</code> to render this page.</p>
+    </article>
+  </div>
+{% endif %}
