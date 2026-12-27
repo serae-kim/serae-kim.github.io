@@ -35,6 +35,6 @@ Hello! I'm a Ph.D. candidate in Electrical and Computer Engineering at Seoul Nat
 
 As applications, end devices, networks, and compute platforms become increasingly interconnected, the boundaries that once separated them can no longer be treated as fixed. I see cellular networks as part of the AI infrastructure that is emerging from this shift, and I envision systems that coordinate across these layers to meet changing needs, rather than optimizing each in isolation.
 
-I work toward this vision in cellular RANs, where real-time requirements, standardized protocol stacks, and shared compute make such cross-boundary design both consequential and challenging. My research interests include **AI infrastructure**, **cellular systems**, and **RAN cloudification**.
+I work toward this vision in cellular RANs, where real-time requirements, standardized protocol stacks, and shared compute make such cross-boundary design both consequential and challenging. My research interests include **RAN cloudification**, **cellular systems**, and **AI infrastructure**.
 
 I'm always glad to talk about these topics. The best way to reach me is by email at [seraekim@snu.ac.kr](mailto:seraekim@snu.ac.kr).
