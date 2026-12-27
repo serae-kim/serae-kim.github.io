@@ -33,7 +33,6 @@ cv:
       - title: End-to-End Coordination of RAN and Edge Server for Latency-Critical Inference Serving over Cellular Networks
         publisher: ACM CoNEXT (Proceedings of the ACM on Networking)
         releaseDate: 2025-11
-        url: https://doi.org/10.1145/3768987
         summary: "S. Jin, **S. Kim**, S. Ha, K. Lee"
       - title: Co-scheduling of Radio and Computing Resource for Resource-Efficient Latency Guarantee in 6G
         publisher: CloudNet Workshop
@@ -54,10 +53,6 @@ cv:
       - bullet: "**S. Kim**, S. Jin, K. Lee. *Radio Resource Allocation for Application Performance Guarantees Using Application-Level Information.* JCCI, 2023."
 
     Honors and Awards:
-      - title: Gold Prize, Samsung HumanTech Paper Award
-        date: "2023"
-        awarder: Samsung
-        summary: With Sunghyun Jin
       - title: Encouragement Award, KICS Fall Undergraduate Paper Competition
         date: "2019"
         awarder: Korean Institute of Communications and Information Sciences (KICS)
@@ -89,10 +84,23 @@ cv:
     Media:
       - bullet: "Television appearance, YTN (in Korean). [Video](https://youtu.be/aS2BxmvkFlc)"
 
+    Patent Applications (International):
+      - bullet: "Method and Apparatus for Energy-Efficient Radio and Computing Resource Allocation for AI Services in RAN. PCT/KR2026/015083, filed 2026."
+
     Patent Applications (Korea):
-      - bullet: "Shared Memory Space for Meeting Application Latency through Joint Control of Edge Servers and O-RAN. 10-2024-0167121, 2024."
-      - bullet: "Mobile Network Architecture for Combining Distributed O-RAN Functions with Cloud-Based Applications. 10-2024-0167137, 2024."
-      - bullet: "Method and Apparatus for Slice Resource Scheduling in Radio Access Networks. 10-2023-0183230, 2023."
-      - bullet: "Method and Apparatus for Per-Slice Radio Resource Allocation. 10-2023-0172222, 2023."
-      - bullet: "Cooperative Scheduling of Radio and Computing Resources for Application-Level Performance Guarantees. 10-2023-0163850, 2023."
-      - bullet: "Radio Resource Allocation for Guaranteeing Application Service Performance. 10-2023-0160582, 2023."
+      - bullet: "RAN Compute Timing and Workload Control on Shared Computing Infrastructure. 10-2026-0250914, filed 2026."
+      - bullet: "Energy-Efficient Radio and Computing Resource Allocation for AI Services in RAN. 10-2025-0143071, filed 2025."
+      - bullet: "Method for MAC Scheduling in Wireless Communication and Electronic Device Therefor. 10-2025-0119318 and 10-2025-0101399, filed 2025."
+      - bullet: "Shared Memory Space for Meeting Application Latency through Joint Control of Edge Servers and O-RAN. 10-2024-0167121, filed 2024."
+      - bullet: "Mobile Network Architecture for Combining Distributed O-RAN Functions with Cloud-Based Applications. 10-2024-0167137, filed 2024."
+      - bullet: "Method and Apparatus for Slice Resource Scheduling in Radio Access Networks. 10-2023-0183230, filed 2023."
+      - bullet: "Method and Apparatus for Per-Slice Radio Resource Allocation. 10-2023-0172222, filed 2023."
+      - bullet: "Cooperative Scheduling of Radio and Computing Resources for Application-Level Performance Guarantees. 10-2023-0163850, filed 2023."
+      - bullet: "Radio Resource Allocation for Guaranteeing Application Service Performance. 10-2023-0160582, filed 2023."
+
+    Software Registrations (Korea):
+      - bullet: "Application-Network Programmable Interface for Determining Network Priority and Recomputation Level from High-Level Application Requests. 2026."
+      - bullet: "gNB-Side DNN Inference Dispatch Controller for Cooperative Operation of RAN and MEC. 2026."
+      - bullet: "OAI-Based RRM Software for Resource-Efficiently Meeting Network Transfer-Time Requirements. 2024."
+      - bullet: "Simulator for Channel-Adaptive Resource Allocation in Radio Access Networks. 2022."
+      - bullet: "Simulator for Measuring the Distribution of Mobile Nodes Capable of Data Delivery by Transmit Power. C-2019-035663, 2019."
