@@ -87,7 +87,11 @@ cv:
       - bullet: "NxC Lab featured on *Golden Compass* (황금나침반), YTN, Korea, November 2026. [Video](https://youtu.be/aS2BxmvkFlc)"
       - bullet: "Talk, A3 Foresight Program, Beijing, China, 2024."
 
-    Patent Applications (International):
+    Granted and Allowed Patents (Korea):
+      - bullet: "Kyunghan Lee, Sunghyun Jin, **Serae Kim**. *Shared Memory Space for Meeting Application Latency through Joint Control of Edge Servers and O-RAN.* 10-2024-0167121, filed 2024 (allowed; registration pending)."
+      - bullet: "Kyunghan Lee, Sunghyun Jin, **Serae Kim**. *Mobile Network Architecture for Combining Distributed O-RAN Functions with Cloud-Based Applications.* 10-2024-0167137, filed 2024 (allowed; registration pending)."
+
+    Patent Applications (International, PCT):
       - bullet: "Kyunghan Lee, Sunghyun Jin, **Serae Kim**. *Method and Apparatus for Energy-Efficient Radio and Computing Resource Allocation for AI Services in RAN.* PCT/KR2026/015083, filed 2026."
 
     Patent Applications (Korea):
@@ -95,14 +99,12 @@ cv:
       - bullet: "Kyunghan Lee, Sunghyun Jin, **Serae Kim**. *Energy-Efficient Radio and Computing Resource Allocation for AI Services in RAN.* 10-2025-0143071, filed 2025."
       - bullet: "Kyunghan Lee, Sunghyun Jin, **Serae Kim**, Changmin Lee. *Method and Electronic Device for MAC Scheduling in Wireless Communication.* 10-2025-0119318, filed 2025."
       - bullet: "Kyunghan Lee, Sunghyun Jin, **Serae Kim**, Changmin Lee. *Method and Electronic Device for MAC Scheduling in Wireless Communication.* 10-2025-0101399, filed 2025."
-      - bullet: "Kyunghan Lee, Sunghyun Jin, **Serae Kim**. *Shared Memory Space for Meeting Application Latency through Joint Control of Edge Servers and O-RAN.* 10-2024-0167121, filed 2024."
-      - bullet: "Kyunghan Lee, Sunghyun Jin, **Serae Kim**. *Mobile Network Architecture for Combining Distributed O-RAN Functions with Cloud-Based Applications.* 10-2024-0167137, filed 2024."
-      - bullet: "Kyunghan Lee, **Serae Kim**. *Method and Apparatus for Slice Resource Scheduling in Radio Access Networks.* 10-2023-0183230, filed 2023."
-      - bullet: "Kyunghan Lee, **Serae Kim**. *Method and Apparatus for Per-Slice Radio Resource Allocation.* 10-2023-0172222, filed 2023."
+      - bullet: "Kyunghan Lee, **Serae Kim**. *Method and Apparatus for Slice Resource Scheduling in Radio Access Networks.* 10-2023-0183230, filed 2023 (PCT application also filed)."
+      - bullet: "Kyunghan Lee, **Serae Kim**. *Method and Apparatus for Per-Slice Radio Resource Allocation.* 10-2023-0172222, filed 2023 (PCT application also filed)."
       - bullet: "Kyunghan Lee, Sunghyun Jin, **Serae Kim**. *Cooperative Scheduling of Radio and Computing Resources for Application-Level Performance Guarantees.* 10-2023-0163850, filed 2023."
       - bullet: "Kyunghan Lee, **Serae Kim**, Sunghyun Jin. *Radio Resource Allocation for Guaranteeing Application Service Performance.* 10-2023-0160582, filed 2023."
 
-    Software Registrations (Korea):
+    Software Copyright Registrations (Korea):
       - bullet: "Kyunghan Lee, **Serae Kim**, Sunghyun Jin, Chanjeong Park, DongGyu Yang. *Application-Network Programmable Interface for Determining Network Priority and Recomputation Level from High-Level Application Requests.* 2026."
       - bullet: "Sunghyun Jin, **Serae Kim**. *gNB-Side DNN Inference Dispatch Controller for Cooperative Operation of RAN and MEC.* 2026."
       - bullet: "Kyunghan Lee, **Serae Kim**, Sunghyun Jin. *OAI-Based RRM Software for Resource-Efficiently Meeting Network Transfer-Time Requirements.* 2024."
