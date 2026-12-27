@@ -48,6 +48,14 @@ cv:
       - bullet: "Sunghyun Jin, **Serae Kim**, Kyunghan Lee. *Resource-Efficient Radio Resource Allocation for Application Performance Guarantees.* KICS, 2023."
       - bullet: "**Serae Kim**, Sunghyun Jin, Kyunghan Lee. *Radio Resource Allocation for Application Performance Guarantees Using Application-Level Information.* JCCI, 2023."
 
+    Skills:
+      - name: RAN software
+        keywords: ["OpenAirInterface (OAI)", "NVIDIA Aerial"]
+      - name: Over-the-air testbed setup
+        keywords: ["O-RUs (Benetel, HFR)", "USRP", "Fibrolan Falcon-RX switch"]
+      - name: Compute platforms
+        keywords: ["Intel Xeon", "NVIDIA GH200", "NVIDIA DGX Spark"]
+
     Honors and Awards:
       - title: Encouragement Award, KICS Fall Undergraduate Paper Competition
         date: "2019"
@@ -61,27 +69,21 @@ cv:
         highlights:
           - "Demonstrated a 6G AI API live on site, over the air (5G NR band n79)"
           - "Coordinated multiple vendors to bring up the lab's end-to-end testbed"
-      - company: AI-RAN Alliance
-        position: "Participant, All-Member Meeting (in person)"
-        location: Seoul, Korea
-        date: 2026-11
-      - company: 3GPP
-        position: "Contributor, SA2 #176"
-        location: Prague, Czechia
+      - position: AI-RAN Alliance
+        start_date: 2025-11
+        end_date: 2026-11
+        highlights:
+          - "**All-Member Meeting**, Seoul, Korea, Nov 2026. Participant (in person)"
+          - "**Member Meeting**, Boston, MA, USA, Nov 2025. Participant (in person)"
+      - position: 3GPP
         date: 2026-08
         highlights:
-          - "Seoul National University contribution to the 6G architecture study, Key Issue #19 (6G Network for AI): *Clarification on monitored status for AI inference service execution* (S2-2607949)"
-      - company: 3GPP
-        position: "Participant, SA2 #175 (in person)"
-        location: Dalian, China
-        date: 2026-05
-      - company: AI-RAN Alliance
-        position: "Participant, Member Meeting (in person)"
-        location: Boston, MA, USA
-        date: 2025-11
+          - "**SA2 #176**, Prague, Czechia, Aug 2026. Contributor: Seoul National University contribution to the 6G architecture study, Key Issue #19 (6G Network for AI), *Clarification on monitored status for AI inference service execution* (S2-2607949)"
+          - "**SA2 #175**, Dalian, China, May 2026. Participant (in person)"
       - company: MCNL, Ewha Womans University
         position: Undergraduate Research Intern (V2X)
         location: Seoul, Korea
+        date: "2019"
         highlights:
           - "Advisor: Prof. Hyunggon Park"
 
