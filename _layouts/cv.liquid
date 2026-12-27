@@ -23,12 +23,30 @@ layout: default
   .post-title a[href$=".pdf"]:hover { opacity: 0.85; text-decoration: none; }
   /* Meaning of the * mark in the paper lists */
   #publications + .card > h3::after, #domestic-conference-papers-in-korean + .card > h3::after { content: "* Corresponding author"; display: block; margin-top: 0.3rem; font-size: 0.85rem; color: var(--global-text-color-light); }
+  /* Same left edge for Skills and Honors as for the other lists */
+  .cv .skill-item { margin-left: 40px; padding: 0.35rem 0 !important; }
+  .cv #honors-and-awards + .card .row > div { padding-left: 0; }
+  .cv #honors-and-awards + .card .row { margin-left: -0.25rem; }
+  @media (min-width: 768px) { .cv #honors-and-awards + .card .row { margin-left: -1.5rem; } }
+  .cv ul.list-group { margin-bottom: 0; }
 </style>
 
 {% assign cv_feature_enabled = site.al_folio.features.cv.enabled | default: true %}
 
 {% if site.plugins contains 'al_folio_cv' and cv_feature_enabled %}
-  {% al_folio_cv_render %}
+  {% comment %} The plugin always puts Experience first. Move it after Publications, right before Skills. {% endcomment %}
+  {% capture cv_html %}{% al_folio_cv_render %}{% endcapture %}
+  {% assign mark_exp = '<a class="anchor" id="experience"></a>' %}
+  {% assign mark_edu = '<a class="anchor" id="education"></a>' %}
+  {% assign mark_skl = '<a class="anchor" id="skills"></a>' %}
+  {% if cv_html contains mark_exp and cv_html contains mark_edu and cv_html contains mark_skl %}
+    {% assign part_a = cv_html | split: mark_exp %}
+    {% assign part_b = part_a[1] | split: mark_edu %}
+    {% assign part_c = part_b[1] | split: mark_skl %}
+    {{ part_a[0] }}{{ mark_edu }}{{ part_c[0] }}{{ mark_exp }}{{ part_b[0] }}{{ mark_skl }}{{ part_c[1] }}
+  {% else %}
+    {{ cv_html }}
+  {% endif %}
 {% else %}
   <div class="post">
     <header class="post-header">

@@ -43,28 +43,6 @@ cv:
         releaseDate: "2022"
         summary: "**Serae Kim**, Sunghyun Jin, Junseon Kim, Kyunghan Lee\\*"
 
-    Domestic Conference Papers (in Korean):
-      - bullet: "**Serae Kim**, Sunghyun Jin, Taehun Kim, Kyunghan Lee\\*. *A Customized Radio Resource Scheduling Framework for Stable Application-Level Delay Guarantees under Wireless Channel Variation.* KICS, 2025."
-      - bullet: "Sunghyun Jin, **Serae Kim**, Kyunghan Lee\\*. *Resource-Efficient Radio Resource Allocation for Application Performance Guarantees.* KICS, 2023."
-      - bullet: "**Serae Kim**, Sunghyun Jin, Kyunghan Lee\\*. *Radio Resource Allocation for Application Performance Guarantees Using Application-Level Information.* JCCI, 2023."
-      - bullet: "Misun Yu, Minkyung Kim, **Serae Kim**, Jungmin Kwon, Hyunggon Park. *A Study on Measuring the Distribution of Mobile Nodes Capable of Data Delivery by Transmit Power.* KICS, pp. 419-420, 2019."
-
-    Skills:
-      - name: RAN software
-        keywords: ["OpenAirInterface (OAI)", "NVIDIA Aerial"]
-      - name: Over-the-air testbed setup
-        keywords: ["O-RUs (Benetel, HFR)", "USRP", "Fibrolan Falcon-RX switch"]
-      - name: Compute platforms
-        keywords: ["Intel Xeon", "NVIDIA GH200", "NVIDIA DGX Spark"]
-
-    Honors and Awards:
-      - title: Encouragement Award, KICS Fall Undergraduate Paper Competition, 2019
-        awarder: Korean Institute of Communications and Information Sciences (KICS)
-        summary: "For *A Study on Measuring the Distribution of Mobile Nodes Capable of Data Delivery by Transmit Power*"
-      - title: Merit-Based Admission Scholarship, 2017
-        awarder: Ewha Womans University
-        summary: Full tuition for one year, awarded for outstanding early admission
-
     Experience:
       - company: 6G Vision Fest 2026
         position: "Live Demonstration: 6G AI API on an End-to-End NVIDIA Aerial Testbed"
@@ -91,14 +69,36 @@ cv:
         highlights:
           - "Advisor: Prof. Hyunggon Park"
 
-    Teaching:
-      - bullet: "Teaching Assistant, Design of Network Protocols with Experiments, Seoul National University, Fall 2023"
-      - bullet: "Teaching Assistant, Data Structure, Seoul National University, Fall 2022"
+    Skills:
+      - name: RAN software
+        keywords: ["OpenAirInterface (OAI)", "NVIDIA Aerial"]
+      - name: Over-the-air testbed setup
+        keywords: ["O-RUs (Benetel, HFR)", "USRP", "Fibrolan Falcon-RX switch"]
+      - name: Compute platforms
+        keywords: ["Intel Xeon", "NVIDIA GH200", "NVIDIA DGX Spark"]
+
+    Honors and Awards:
+      - title: Encouragement Award, KICS Fall Undergraduate Paper Competition, 2019
+        awarder: Korean Institute of Communications and Information Sciences (KICS)
+        summary: "For *A Study on Measuring the Distribution of Mobile Nodes Capable of Data Delivery by Transmit Power*"
+      - title: Merit-Based Admission Scholarship, 2017
+        awarder: Ewha Womans University
+        summary: Full tuition for one year, awarded for outstanding early admission
 
     Talks:
       - bullet: "Invited talk, Fibrolan Annual Sales Meeting, Israel (online), January 2027."
       - bullet: "NXC Lab featured on *Golden Compass* (황금나침반), YTN, Korea, November 2026. [Video](https://youtu.be/aS2BxmvkFlc)"
       - bullet: "Talk, A3 Foresight Program, Beijing, China, 2024."
+
+    Teaching:
+      - bullet: "Teaching Assistant, Design of Network Protocols with Experiments, Seoul National University, Fall 2023"
+      - bullet: "Teaching Assistant, Data Structure, Seoul National University, Fall 2022"
+
+    Domestic Conference Papers (in Korean):
+      - bullet: "**Serae Kim**, Sunghyun Jin, Taehun Kim, Kyunghan Lee\\*. *A Customized Radio Resource Scheduling Framework for Stable Application-Level Delay Guarantees under Wireless Channel Variation.* KICS, 2025."
+      - bullet: "Sunghyun Jin, **Serae Kim**, Kyunghan Lee\\*. *Resource-Efficient Radio Resource Allocation for Application Performance Guarantees.* KICS, 2023."
+      - bullet: "**Serae Kim**, Sunghyun Jin, Kyunghan Lee\\*. *Radio Resource Allocation for Application Performance Guarantees Using Application-Level Information.* JCCI, 2023."
+      - bullet: "Misun Yu, Minkyung Kim, **Serae Kim**, Jungmin Kwon, Hyunggon Park. *A Study on Measuring the Distribution of Mobile Nodes Capable of Data Delivery by Transmit Power.* KICS, pp. 419-420, 2019."
 
     Granted and Allowed Patents (Korea):
       - bullet: "Kyunghan Lee, Sunghyun Jin, **Serae Kim**. *Shared Memory Space for Meeting Application Latency through Joint Control of Edge Servers and O-RAN.* 10-2024-0167121, filed 2024 (allowed; registration pending)."
