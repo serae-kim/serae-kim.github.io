@@ -14,7 +14,6 @@ cv:
         start_date: 2022-03
         highlights:
           - "Advisor: Prof. Kyunghan Lee, Networked Computing Lab (NxC)"
-          - "Thesis: Cellular RANs as Coordination Substrates: Application Semantics, Shared Compute, and Public Guarantees"
 
       - institution: Ewha Womans University
         location: Seoul, Korea
@@ -22,8 +21,6 @@ cv:
         studyType: B.S.
         start_date: 2017-03
         end_date: 2022-02
-        highlights:
-          - "Undergraduate research intern, MCNL (V2X), advised by Prof. Hyunggon Park"
 
     Publications:
       - title: "AppRAN: Lookahead Scheduling for Timely Delivery of Application Data Units in O-RAN"
@@ -59,9 +56,12 @@ cv:
 
     Experience:
       - company: 6G Vision Fest 2026
-        position: "Live Demonstration, 6G AI API"
+        position: "Live Demonstration: 6G AI API on an End-to-End NVIDIA Aerial Testbed"
         location: Incheon, Korea
         date: 2026-12
+        highlights:
+          - "Demonstrated a 6G AI API live on the lab's end-to-end NVIDIA Aerial testbed"
+          - "Coordinated multiple vendors to bring up the testbed"
       - company: 3GPP
         position: "Contributor, SA2 #176"
         location: Prague, Czechia
@@ -72,15 +72,15 @@ cv:
         position: "Participant, SA2 #175 (in person)"
         location: Dalian, China
         date: 2026-05
-      - company: Seoul National University
-        position: Teaching Assistant, Design of Network Protocols with Experiments
-        date: 2023-09
-      - company: Seoul National University
-        position: Teaching Assistant, Data Structure
-        date: 2022-09
+      - company: MCNL, Ewha Womans University
+        position: Undergraduate Research Intern (V2X)
+        location: Seoul, Korea
+        highlights:
+          - "Advisor: Prof. Hyunggon Park"
 
-    Systems and Demonstrations:
-      - bullet: "**End-to-end NVIDIA Aerial testbed.** Coordinated multiple vendors to bring up the lab's end-to-end testbed."
+    Teaching:
+      - bullet: "Teaching Assistant, Design of Network Protocols with Experiments, Seoul National University, Fall 2023"
+      - bullet: "Teaching Assistant, Data Structure, Seoul National University, Fall 2022"
 
     Invited Talks:
       - bullet: "Fibrolan Annual Sales Meeting, Israel (online), January 2027."
