@@ -82,11 +82,9 @@ cv:
       - bullet: "Teaching Assistant, Design of Network Protocols with Experiments, Seoul National University, Fall 2023"
       - bullet: "Teaching Assistant, Data Structure, Seoul National University, Fall 2022"
 
-    Invited Talks:
-      - bullet: "Fibrolan Annual Sales Meeting, Israel (online), January 2027."
-
-    Media:
-      - bullet: "Television appearance, YTN (in Korean). [Video](https://youtu.be/aS2BxmvkFlc)"
+    Talks:
+      - bullet: "Invited talk, Fibrolan Annual Sales Meeting, Israel (online), January 2027."
+      - bullet: "Guest, *Golden Compass* (황금나침반), YTN, Korea. [Video](https://youtu.be/aS2BxmvkFlc)"
 
     Patent Applications (International):
       - bullet: "Method and Apparatus for Energy-Efficient Radio and Computing Resource Allocation for AI Services in RAN. PCT/KR2026/015083, filed 2026."
