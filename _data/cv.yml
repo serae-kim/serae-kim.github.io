@@ -47,6 +47,7 @@ cv:
       - bullet: "**Serae Kim**, Sunghyun Jin, Taehun Kim, Kyunghan Lee\\*. *A Customized Radio Resource Scheduling Framework for Stable Application-Level Delay Guarantees under Wireless Channel Variation.* KICS, 2025."
       - bullet: "Sunghyun Jin, **Serae Kim**, Kyunghan Lee\\*. *Resource-Efficient Radio Resource Allocation for Application Performance Guarantees.* KICS, 2023."
       - bullet: "**Serae Kim**, Sunghyun Jin, Kyunghan Lee\\*. *Radio Resource Allocation for Application Performance Guarantees Using Application-Level Information.* JCCI, 2023."
+      - bullet: "Misun Yu, Minkyung Kim, **Serae Kim**, Jungmin Kwon, Hyunggon Park. *A Study on Measuring the Distribution of Mobile Nodes Capable of Data Delivery by Transmit Power.* KICS, pp. 419-420, 2019."
 
     Skills:
       - name: RAN software
@@ -60,6 +61,11 @@ cv:
       - title: Encouragement Award, KICS Fall Undergraduate Paper Competition
         date: "2019"
         awarder: Korean Institute of Communications and Information Sciences (KICS)
+        summary: "For *A Study on Measuring the Distribution of Mobile Nodes Capable of Data Delivery by Transmit Power*"
+      - title: Merit-Based Admission Scholarship
+        date: "2017"
+        awarder: Ewha Womans University
+        summary: Full tuition for one year, awarded for outstanding early admission
 
     Experience:
       - company: 6G Vision Fest 2026
@@ -74,7 +80,7 @@ cv:
         end_date: 2026-11
         highlights:
           - "**All-Member Meeting**, Seoul, Korea, Nov 2026. Participant (in person)"
-          - "**Member Meeting**, Boston, MA, USA, Nov 2025. Participant (in person)"
+          - "**All-Member Meeting**, Boston, MA, USA, Nov 2025. Participant (in person)"
       - position: 3GPP
         date: 2026-08
         highlights:
